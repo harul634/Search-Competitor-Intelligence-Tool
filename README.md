@@ -8,26 +8,6 @@ A competitive intelligence platform analyzing media coverage and sentiment trend
 
 ---
 
-## 📋 Table of Contents
-
-- [Overview](#overview)
-- [Team](#team)
-- [Project Context](#project-context)
-- [Features](#features)
-- [Architecture](#architecture)
-- [Technical Implementation](#technical-implementation)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Data Collection](#data-collection)
-- [Analysis Capabilities](#analysis-capabilities)
-- [Performance Metrics](#performance-metrics)
-- [Project Methodology](#project-methodology)
-- [Business Value](#business-value)
-- [Future Enhancements](#future-enhancements)
-- [Acknowledgments](#acknowledgments)
-
----
-
 ## 🎯 Overview
 
 **One Oak Flow** is a competitive intelligence platform developed as part of the MSBA 2025 Capstone Project at Arizona State University's W.P. Carey School of Business. The platform automates the analysis of media coverage in the vacation rental industry, providing actionable insights that previously required weeks of manual analysis.
